@@ -1,0 +1,6 @@
+names:
+  0: CaribflyMale
+  1: CaribflyFemale
+  2: Caribfly_Unkown
+path: .
+train: train.txt

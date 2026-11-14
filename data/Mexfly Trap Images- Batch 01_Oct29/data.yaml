@@ -1,0 +1,6 @@
+names:
+  0: Mexfly_Male
+  1: Mexfly_Female
+  2: Mexfly_Unknown
+path: .
+train: train.txt
