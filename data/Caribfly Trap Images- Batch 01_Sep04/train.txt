@@ -1,5 +1,0 @@
-data/images/train/01_Caribfly_Jackson no flash_original.jpg
-data/images/train/02_Caribfly_Jackson no flash_original.jpg
-data/images/train/03_Caribfly_Jackson no flash_original.jpg
-data/images/train/04_Caribfly_Jackson no flash_original.jpg
-data/images/train/05_Caribfly_Jackson no flash_original.jpg
