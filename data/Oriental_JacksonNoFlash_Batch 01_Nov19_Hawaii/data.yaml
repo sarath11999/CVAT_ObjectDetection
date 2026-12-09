@@ -1,0 +1,5 @@
+names:
+  0: Oriental fruit fly_Male
+  1: Oriental fruit fly_Female
+path: .
+train: train.txt

@@ -1,0 +1,6 @@
+names:
+  0: Medfly_Male
+  1: Medfly_Female
+  2: Medfly_Unknown
+path: .
+train: train.txt
